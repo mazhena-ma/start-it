@@ -1,0 +1,5 @@
+Projekt: Start IT
+Autorka: Marzena Magadia
+Plik utworzony lokalnie na komputerze.
+Cel: Demonstracja przesylania zmian na GitHub.
+
