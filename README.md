@@ -11,3 +11,10 @@ Celem projektu jest stworzenie aplikacji umożliwiającej przeglądanie i filtro
 ## Autorka
 
 Marzena Magadia
+
+## Planowane funkcjonalności
+
+- Wyświetlanie listy wydarzeń.
+- Filtrowanie według kategorii.
+- Wyszukiwanie wydarzeń.
+- Wyświetlanie szczegółów wydarzenia.
