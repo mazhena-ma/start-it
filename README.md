@@ -1,2 +1,13 @@
-# start-it
-Katalog fikcyjnych wydarzeń studenckich
+# Start IT – Katalog wydarzeń studenckich
+
+## Opis projektu
+
+Projekt przedstawia katalog fikcyjnych wydarzeń studenckich.
+
+## Cel projektu
+
+Celem projektu jest stworzenie aplikacji umożliwiającej przeglądanie i filtrowanie wydarzeń studenckich.
+
+## Autorka
+
+Marzena Magadia
