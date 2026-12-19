@@ -14,3 +14,8 @@
 - Data: 29.01.2027
 - Kategoria: Integracja
 - Miejsce: Wilno
+
+## Konferencja nowych technologii
+- Data: 05.02.2027
+- Kategoria: Technologia
+- Miejsce: Wilno
